@@ -26,7 +26,9 @@ public class PublicClass
         public PublicClass(int input) => PrivateProperty = input;
 ```
 
-It also uses attributes such as `Obsolete("Message")` to highlight that a function has been deprecated. 
+Notice how the content of the summary attribute are visible in the screenshot above.
+
+Fixture Explorer also uses attributes such as `Obsolete("Message")` to highlight that a function has been deprecated. You can also see that in above screenshot. Here is how to specify that:
 
 ```c#
 namespace TestAssembly
@@ -50,6 +52,11 @@ namespace TestAssembly
 }
 ```
 
+A few points to highlight here:
+* The first constructor does not have documentation, but the class has. So that is used instead.
+* The second constructor has documentation for summary and params. Both are shown. The class documentation is not used here.
+* While the constructors are not marked obsolete, they are still marked as deprecated in the screenshot, since the class is marked obsolete.
+
 The second table shows all the functions that are available per fixture class. Here are the first few lines of that:
 
 ![Fixture Functions of Test Assembly](images/FixtureFunctionsTestAssembly.png)
@@ -58,4 +65,5 @@ Some notes:
 * If the `Documentation` field happens to be empty, then there is no corresponding XML documentation for the element, and it doesn’t have an `Obsolete` attribute. 
 * If you mark a class `Obsolete`, then members without their own documentation will also receive the deprecation notification. 
 * If you don’t document constructors but do document the class, the class documentation will be taken over for the constructors.
-* The table will also show internal methods or properties, but by convention these are not intended for public use, and the `Documentation` column will warn about that. 
+* The table will also show internal methods or properties, but by convention these are not intended for public use, and the `Documentation` column will warn about that via `Internal use only. Do not use in tests'.
+* Also the documentation elements `<returns>` and `<remarks>` are taken over in the `Documentation` field if they exist.
