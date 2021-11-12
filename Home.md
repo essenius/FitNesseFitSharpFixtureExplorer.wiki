@@ -1,5 +1,7 @@
 Welcome to the FitNesseFitSharpFixtureExplorer wiki!
 
+## Finding out Fixture Capabilities with Fixture Explorer
+
 One of the concerns people sometimes have about FitSharp fixtures is that it isn’t clear which fixture functions are available unless you have the assembly documentation. Using .Net reflection, it is possible to identify the fixture functions that are available to FitSharp. The Fixture Explorer takes this approach and shows the result in a Table table. [This repo](..) contains the source code. 
 
 The assembly has a very simple interface. Here is an example:
