@@ -69,3 +69,5 @@ Some notes:
 * If you don’t document constructors but do document the class, the class documentation will be taken over for the constructors.
 * The table will also show internal methods or properties, but by convention these are not intended for public use, and the `Documentation` column will warn about that via `Internal use only. Do not use in tests'.
 * Also the documentation elements `<returns>` and `<remarks>` are taken over in the `Documentation` field if they exist.
+
+[Acceptance Testing Wiki](../../AcceptanceTesting/wiki)
